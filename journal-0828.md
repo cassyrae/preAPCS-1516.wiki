@@ -1,0 +1,3 @@
+* We are required to learn Linux commands for this class because we will be experimenting and creating programs through Linux.
+* We practice Linux commands to gain a better overall understanding of the commands to use later when creating programs.
+* The philosophy for Linux is to tinker until you better understand the system and the better you understand the system, the better programs you could create. The implications that do with this for programing are that we will learn more from experimentation than from following orders.  
