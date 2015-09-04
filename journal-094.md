@@ -1,1 +1,1 @@
-Algorithmic art I might make would be a type of spiral like the golden ratio, or a fractal, with a variety of colors and shades.
+Algorithmic art I might make would be a type of spiral like the golden ratio, or a fractal, with a variety of colors and shades. It might also include a variety of shapes such as circles, triangles, squares, and so forth.
