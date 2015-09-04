@@ -1,0 +1,1 @@
+Algorithmic art I might make would be a type of spiral like the golden ratio, or a fractal, with a variety of colors and shades.
